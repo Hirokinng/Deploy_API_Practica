@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Juancho miguel",
+    "email": "juancho@email.com",
+    "edad": 25,
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Juan Ramon",
+    "email": "Juan Ramon@email.com",
+    "edad": 28,
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Hiroki Yano Romero",
+    "email": "Hiroki@email.com",
+    "edad": 20,
+    "activo": true
+  },
+  {
+    "id": 5,
+    "nombre": "",
+    "email": "Hiroki@email.com",
+    "edad": 20,
+    "activo": true
+  }
+]
